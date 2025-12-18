@@ -1,0 +1,15 @@
+{
+  "originHash" : "d09117a7762674a2ca18d50b3e2ac42bdd1fe01caa697c0f10e5a23725f814b9",
+  "pins" : [
+    {
+      "identity" : "swift-atomics",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/apple/swift-atomics",
+      "state" : {
+        "revision" : "b601256eab081c0f92f059e12818ac1d4f178ff7",
+        "version" : "1.3.0"
+      }
+    }
+  ],
+  "version" : 3
+}
